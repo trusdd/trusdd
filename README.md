@@ -65,7 +65,8 @@ Your receipts, contracts, warranties, and medical records are scattered across f
 
 <br>
 
-![CI](https://github.com/trusdd/papertrail/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/trusdd/papertrail/actions/workflows/tests.yml/badge.svg)
+![Release](https://github.com/trusdd/papertrail/actions/workflows/release.yml/badge.svg)
 
 <br>
 
