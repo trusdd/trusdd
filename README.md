@@ -54,6 +54,42 @@ I am a **Software Engineer** specializing in frontend development with a strong 
 
 ## 🚀 Featured Projects 
 
+### 🏆 papertrail — flagship desktop app
+> **Local document organizer with OCR search. Your papers never leave your computer.**
+
+Your receipts, contracts, warranties, and medical records are scattered across folders named "Downloads" and "Desktop". **papertrail** turns that chaos into a searchable, private archive — like Google Photos, but for your papers.
+
+<div align="center">
+
+**macOS** &nbsp;·&nbsp; `Python` &nbsp;·&nbsp; `Tkinter` &nbsp;·&nbsp; `SQLite` &nbsp;·&nbsp; `Tesseract OCR`
+
+<br>
+
+![CI](https://github.com/trusdd/papertrail/actions/workflows/ci.yml/badge.svg)
+
+<br>
+
+<a href="https://github.com/trusdd/papertrail">
+  <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
+</a>
+<a href="https://github.com/trusdd/papertrail/releases">
+  <img src="https://img.shields.io/badge/Download%20.dmg-0A66C2?style=for-the-badge&logo=apple&logoColor=white" alt="Download .dmg" />
+</a>
+
+</div>
+
+**Why it matters:** a missing middle between cloud services (Google Drive, Dropbox) and self-hosted giants (Paperless-ngx). A regular desktop app that keeps its index in a single SQLite file next to your documents — and never sends a byte over the network.
+
+**Highlights**
+- 🔍 Full-text search inside PDFs and images (OCR via Tesseract)
+- 🔒 **100% local** — no cloud, no accounts, no telemetry
+- 🇷🇺🇬🇧 Russian + English OCR out of the box
+- 📦 Portable archive — copy the folder with documents, keep the index
+- ⚡ Incremental indexing — files re-scanned only when changed (SHA-256)
+- 🧪 39 unit tests, no GUI dependencies in the core
+
+---
+
 ### 🎨 Frontend Showcases
 *Clean UI, solid logic, and responsive design.*
 
