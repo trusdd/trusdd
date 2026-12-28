@@ -1,8 +1,17 @@
  <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=210&section=header&text=TRUSDD&fontSize=76&fontColor=F7F6F2&fontAlignY=38&animation=fadeIn&desc=FRONTEND%20%2F%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=60" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:71866D,100:0D1117&height=260&section=header&text=TRUSDD&fontSize=88&fontColor=F7F6F2&fontAlignY=42&animation=twinkling&desc=FULL-STACK%20DEVELOPER&descSize=16&descColor=A7B5A2&descAlignY=63" />
+<a href="https://t.me/trusdd">
+  <img src="https://img.shields.io/badge/TELEGRAM-@trusdd-0D1117?style=for-the-badge&logo=telegram&logoColor=71866D" alt="Telegram" />
+</a>
+<a href="https://artemiy.tech">
+  <img src="https://img.shields.io/badge/WEBSITE-artemiy.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=71866D" alt="Website" />
+</a>
+<a href="https://www.linkedin.com/in/trusdd/">
+  <img src="https://img.shields.io/badge/LINKEDIN-trusdd-0D1117?style=for-the-badge&logo=linkedin&logoColor=71866D" alt="LinkedIn" />
+</a>
 <br/>
 
-Building digital products with a focus on design, functionality and thoughtful engineering.
+I build digital products — from polished interfaces to backend systems.
 
 </div>
 
@@ -10,7 +19,7 @@ Building digital products with a focus on design, functionality and thoughtful e
 
 <div align="center">
 
-TECH STACK
+01 — TECHNOLOGY
 
 FRONTEND
 
@@ -18,7 +27,7 @@ FRONTEND
 
 BACKEND & DATABASES
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,sqlite,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,sqlite,postgres&theme=dark" />
 
 TOOLS & ENVIRONMENT
 
@@ -27,89 +36,114 @@ TOOLS & ENVIRONMENT
 
 ⸻
 
-SELECTED WORKS
+02 — SELECTED WORKS
 
-01 / DESKTOP APPLICATION
+DESKTOP APPLICATION
 
 <table>
 <tr>
 <td width="100%">
-<h3>🍃 papertrail</h3>
-<p>Local-first document organizer for macOS. Search through PDFs and images using OCR — your files never leave your computer.</p>
-<img src="https://img.shields.io/badge/Python-262626?style=flat-square&logo=python&logoColor=white" />
+<h3>PaperTrail</h3>
+
+Local-first macOS document organizer. Find information inside PDFs and images using OCR — your files stay on your device.
+
+<img src="https://img.shields.io/badge/Python-71866D?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-262626?style=flat-square&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/macOS-262626?style=flat-square&logo=apple&logoColor=white" />
-<br/><br/>
-<a href="https://github.com/trusdd/papertrail"><b>VIEW SOURCE ↗</b></a> &nbsp;·&nbsp;
-<a href="https://github.com/trusdd/papertrail/releases/latest"><b>DOWNLOAD ↗</b></a>
+
+VIEW SOURCE ↗
+  ·  
+DOWNLOAD ↗
+
 </td>
 </tr>
 </table>
 
-02 / FRONTEND DEVELOPMENT
+FRONTEND
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>01 — Vogue Store</h3>
-<p>Luxury streetwear storefront with immersive visuals, product interactions and motion design.</p>
+<h3>01 / Vogue Store</h3>
+
+Luxury streetwear concept with immersive visuals, product interactions and motion design.
+
 <img src="https://img.shields.io/badge/React-262626?style=flat-square&logo=react" />
 <img src="https://img.shields.io/badge/Three.js-262626?style=flat-square&logo=threedotjs" />
-<br/><br/>
-<a href="https://trusdd.github.io/vogue-store/"><b>LIVE DEMO ↗</b></a> · <a href="https://github.com/trusdd/vogue-store"><b>SOURCE ↗</b></a>
+<img src="https://img.shields.io/badge/GSAP-262626?style=flat-square" />
+
+LIVE DEMO ↗
+Source code
+
 </td>
 <td width="50%" valign="top">
-<h3>02 — ArtPhone</h3>
-<p>Responsive frontend concept with interactive UI elements, modern layouts and smooth transitions.</p>
+<h3>02 / ArtPhone</h3>
+
+Responsive frontend concept focused on modern layouts, interactive UI and smooth transitions.
+
 <img src="https://img.shields.io/badge/JavaScript-262626?style=flat-square&logo=javascript" />
 <img src="https://img.shields.io/badge/CSS3-262626?style=flat-square&logo=css3" />
-<br/><br/>
-<a href="https://trusdd.github.io/ArtPhone-redesign/"><b>LIVE DEMO ↗</b></a> · <a href="https://github.com/trusdd/ArtPhone-redesign"><b>SOURCE ↗</b></a>
+
+LIVE DEMO ↗
+Source code
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>03 — ECHO</h3>
-<p>Independent editorial platform exploring digital art, visual culture and creative technology.</p>
+<h3>03 / ECHO</h3>
+
+An editorial platform about digital art, visual culture and creative technology.
+
 <img src="https://img.shields.io/badge/React-262626?style=flat-square&logo=react" />
 <img src="https://img.shields.io/badge/TypeScript-262626?style=flat-square&logo=typescript" />
 <img src="https://img.shields.io/badge/GSAP-262626?style=flat-square" />
-<br/><br/>
-<a href="https://trusdd.github.io/ECHO/"><b>LIVE DEMO ↗</b></a> · <a href="https://github.com/trusdd/ECHO"><b>SOURCE ↗</b></a>
+
+LIVE DEMO ↗
+Source code
+
 </td>
 <td width="50%" valign="top">
-<h3>04 — Dashboard</h3>
-<p>Interactive analytics dashboard with data visualization, filtering, charts and export tools.</p>
+<h3>04 / Dashboard</h3>
+
+Interactive analytics dashboard with charts, data filtering, date ranges and export tools.
+
 <img src="https://img.shields.io/badge/JavaScript-262626?style=flat-square&logo=javascript" />
 <img src="https://img.shields.io/badge/HTML5-262626?style=flat-square&logo=html5" />
 <img src="https://img.shields.io/badge/CSS3-262626?style=flat-square&logo=css3" />
-<br/><br/>
-<a href="https://trusdd.github.io/dashboard/"><b>LIVE DEMO ↗</b></a> · <a href="https://github.com/trusdd/dashboard"><b>SOURCE ↗</b></a>
+
+VIEW SOURCE ↗
+
 </td>
 </tr>
 </table>
 
-03 / BACKEND DEVELOPMENT
+BACKEND
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>01 — Task Manager API</h3>
-<p>REST API with JWT authentication, user management and full task CRUD operations.</p>
+<h3>01 / Task Manager</h3>
+
+REST API with JWT authentication, user management and task CRUD operations.
+
 <img src="https://img.shields.io/badge/Java-262626?style=flat-square&logo=openjdk" />
 <img src="https://img.shields.io/badge/Spring_Boot-262626?style=flat-square&logo=springboot" />
 <img src="https://img.shields.io/badge/JWT-262626?style=flat-square&logo=jsonwebtokens" />
-<br/><br/>
-<a href="https://github.com/trusdd/task-manager"><b>VIEW SOURCE ↗</b></a>
+
+VIEW SOURCE ↗
+
 </td>
 <td width="50%" valign="top">
-<h3>02 — Java Task-Processor</h3>
-<p>Asynchronous background task processing with Java Virtual Threads and Spring Boot.</p>
+<h3>02 / Java Task-Processor</h3>
+
+Asynchronous task processing service built with Java Virtual Threads and Spring Boot.
+
 <img src="https://img.shields.io/badge/Java_21-262626?style=flat-square&logo=openjdk" />
 <img src="https://img.shields.io/badge/Spring_Boot-262626?style=flat-square&logo=springboot" />
-<img src="https://img.shields.io/badge/Project_Loom-262626?style=flat-square" />
-<br/><br/>
-<a href="https://github.com/trusdd/java-task-processor"><b>VIEW SOURCE ↗</b></a>
+
+VIEW SOURCE ↗
+
 </td>
 </tr>
 </table>
@@ -118,22 +152,35 @@ SELECTED WORKS
 
 <div align="center">
 
-GITHUB ANALYTICS
+03 — GITHUB ANALYTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=trusdd&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=F7F6F2&text_color=9CA3AF&icon_color=71866D&include_all_commits=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trusdd&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=F7F6F2&text_color=9CA3AF" />
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=trusdd&bg_color=0d1117&color=71866D&line=71866D&point=F7F6F2&area=true&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=trusdd&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=F7F6F2&text_color=A7B5A2&icon_color=71866D&ring_color=71866D" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trusdd&layout=compact&hide_border=true&bg_color=0D1117&title_color=F7F6F2&text_color=A7B5A2" />
+<br/>
+<img width="65%" src="https://streak-stats.demolab.com?user=trusdd&theme=github-dark-blue&hide_border=true&background=0D1117&ring=71866D&fire=71866D&currStreakLabel=A7B5A2" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=trusdd&bg_color=0D1117&color=A7B5A2&line=71866D&point=F7F6F2&area=true&hide_border=true" />
 </div>
 
 ⸻
 
 <div align="center">
 
+04 — CONTRIBUTION SNAKE
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trusdd/trusdd/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trusdd/trusdd/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/trusdd/trusdd/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+<br/>
+
 LET’S BUILD SOMETHING GREAT.
 
-artemiy.tech  · 
-Telegram  · 
-GitHub
+artemiy.tech
+ · 
+Telegram
+ · 
+LinkedIn
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,100:71866D&height=120&section=footer" />
 </div>
