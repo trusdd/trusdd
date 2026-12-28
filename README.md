@@ -98,8 +98,8 @@ Your receipts, contracts, warranties, and medical records are scattered across f
 |---------|-------------|-------|
 | 👕 **Vogue Studio** | Minimalist fashion e-commerce interface (FW 2026 collection). | [Live Demo ↗](https://trusdd.github.io/vogue-store/) |
 | 📱 **ArtPhone** | Apple store UI redesign with a focus on animations and layout. | [Live Demo ↗](https://trusdd.github.io/ArtPhone-redesign/) |
+| 🧣 **Echo** | Digital Art & Culture. | [Live Demo ↗](https://trusdd.github.io/ECHO/) |
 | 📊 **Analytics Dashboard** | Real‑time business metrics & interactive admin panel. | [Live Demo ↗](https://trusdd.github.io/dashboard/) |
-| 💬 **Citation** | Interactive quote generator featuring clean typography. | [Live Demo ↗](https://trusdd.github.io/citation-redesign/) |
 
 ### ⚙️ Java & Backend Architecture
 *Focusing on OOP, security, and RESTful APIs.*
