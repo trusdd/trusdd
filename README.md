@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=git,github,apple&theme=dark" alt="Git, GitHub and macOS" />
 
-**AI Tools**
+**AI TOOLS**
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/codex.svg?v=1" width="48" height="48" alt="Codex" />
