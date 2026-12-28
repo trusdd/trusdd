@@ -18,6 +18,18 @@
 
 <img src="https://skillicons.dev/icons?i=git,github,apple&theme=dark" alt="Git, GitHub and macOS" />
 
+**AI Tools**
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/codex.svg?v=1" width="48" height="48" alt="Codex" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/openai.svg?v=1" width="48" height="48" alt="ChatGPT" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/cursor.svg?v=1" width="48" height="48" alt="Cursor" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/gemini.svg?v=1" width="48" height="48" alt="Gemini" />
+</div>
+
 ---
 
 ## SELECTED PROJECTS
