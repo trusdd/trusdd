@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">TRUSDD — Full-Stack Developer</title>
+  <desc id="description">Animated dark portfolio header with sage-green accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#151D19"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A7B5A2"/>
+      <stop offset="1" stop-color="#71866D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#background)"/>
+  <path d="M56 260H1144" stroke="#71866D" stroke-opacity=".18"/>
+  <circle cx="1020" cy="72" r="52" fill="#71866D" opacity=".08">
+    <animate attributeName="r" values="48;58;48" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".05;.14;.05" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="236" r="3" fill="#A7B5A2">
+    <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="160" fill="#F7F6F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="14" text-anchor="middle">TRUSDD</text>
+  <text x="600" y="210" fill="#A7B5A2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="6" text-anchor="middle">FULL-STACK DEVELOPER</text>
+  <path d="M438 240H762" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-width="2" stroke-dasharray="324" stroke-dashoffset="324">
+    <animate attributeName="stroke-dashoffset" from="324" to="0" dur="2s" fill="freeze"/>
+    <animate attributeName="opacity" values=".55;1;.55" dur="4s" begin="2s" repeatCount="indefinite"/>
+  </path>
+</svg>
