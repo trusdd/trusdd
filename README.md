@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="TRUSDD — Full-Stack Developer" />
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/profile-header.svg?v=1" width="100%" alt="TRUSDD — Full-Stack Developer" />
 </div>
 
 <br />
@@ -122,9 +122,9 @@
 ## LET'S CONNECT
 
 <div align="center">
-  <a href="https://t.me/trusdd"><img src="./assets/icons/telegram.svg" width="20" height="20" alt="" /> Telegram</a>
+  <a href="https://t.me/trusdd"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/telegram.svg?v=1" width="20" height="20" alt="" /> Telegram</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://artemiy.tech"><img src="./assets/icons/website.svg" width="20" height="20" alt="" /> Website</a>
+  <a href="https://artemiy.tech"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/website.svg?v=1" width="20" height="20" alt="" /> Website</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/trusdd/"><img src="./assets/icons/linkedin.svg" width="20" height="20" alt="" /> LinkedIn</a>
+  <a href="https://www.linkedin.com/in/trusdd/"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/linkedin.svg?v=1" width="20" height="20" alt="" /> LinkedIn</a>
 </div>
