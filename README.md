@@ -32,7 +32,7 @@ maintainability, performance and thoughtful engineering.
 - Animation and interaction design
 - Rendering and performance
 
-    </td>
+</td>
     <td width="50%" valign="top">
 
 ### Backend Engineering
@@ -43,7 +43,7 @@ maintainability, performance and thoughtful engineering.
 - Data persistence
 - Asynchronous processing
 
-    </td>
+</td>
   </tr>
 </table>
 
@@ -59,7 +59,7 @@ maintainability, performance and thoughtful engineering.
 
 **Engineering Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux&theme=light" alt="Git, GitHub, Docker and Linux" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,windows,apple&theme=light" alt="Git, GitHub, Docker, Linux, Windows and Apple" />
 
 ---
 
@@ -87,7 +87,7 @@ animation orchestration and responsive layouts.
 [Live Demo](https://trusdd.github.io/ECHO/)
 · [Source Code](https://github.com/trusdd/ECHO)
 
-    </td>
+</td>
   </tr>
   <tr>
     <td width="100%" valign="top">
@@ -105,7 +105,7 @@ immersive product presentation and visual interaction.
 [Live Demo](https://trusdd.github.io/vogue-store/)
 · [Source Code](https://github.com/trusdd/vogue-store)
 
-    </td>
+</td>
   </tr>
   <tr>
     <td width="100%" valign="top">
@@ -123,7 +123,7 @@ and frontend implementation.
 [Live Demo](https://trusdd.github.io/ArtPhone-redesign/)
 · [Source Code](https://github.com/trusdd/ArtPhone-redesign)
 
-    </td>
+</td>
   </tr>
 </table>
 
@@ -148,7 +148,7 @@ local persistence and automated testing.
 
 [Source Code](https://github.com/trusdd/papertrail)
 
-    </td>
+</td>
   </tr>
 </table>
 
