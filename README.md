@@ -1,132 +1,196 @@
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/profile-header.svg?v=1" width="100%" alt="TRUSDD — Full-Stack Developer" />
 </div>
 
 <br />
 
-## TECH STACK
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,threejs,gsap&theme=dark" alt="JavaScript, TypeScript, React, HTML, CSS, Three.js and GSAP" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,sqlite&theme=dark" alt="Java, Spring Boot, Python and SQLite" />
-
-**Tools & Environment**
-
-<img src="https://skillicons.dev/icons?i=git,github,apple&theme=dark" alt="Git, GitHub and macOS" />
-
-**AI TOOLS**
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/codex.svg?v=1" width="48" height="48" alt="Codex" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/openai.svg?v=1" width="48" height="48" alt="ChatGPT" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/cursor.svg?v=1" width="48" height="48" alt="Cursor" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/gemini.svg?v=1" width="48" height="48" alt="Gemini" />
+
+# Full-Stack Developer
+
+**Frontend Engineering · Backend Architecture · Web Applications**
+
+Building modern digital experiences with a focus on
+maintainability, performance and thoughtful engineering.
+
 </div>
 
 ---
 
-## SELECTED PROJECTS
+## ENGINEERING FOCUS
 
-<h3>01 &nbsp; / &nbsp; DESKTOP APPLICATION</h3>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### Frontend Engineering
+
+- Component-based architecture
+- Responsive interfaces
+- UI state and routing
+- Animation and interaction design
+- Rendering and performance
+
+    </td>
+    <td width="50%" valign="top">
+
+### Backend Engineering
+
+- REST API design
+- Application architecture
+- Authentication and authorization
+- Data persistence
+- Asynchronous processing
+
+    </td>
+  </tr>
+</table>
+
+## TECHNOLOGY STACK
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,threejs&theme=light" alt="JavaScript, TypeScript, React, HTML, CSS and Three.js" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=java,spring,python,sqlite&theme=light" alt="Java, Spring, Python and SQLite" />
+
+**Engineering Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux&theme=light" alt="Git, GitHub, Docker and Linux" />
+
+---
+
+## SELECTED WORK
+
+### 01 / DIGITAL PRODUCTS
 
 <table>
   <tr>
     <td width="100%" valign="top">
-      <h3>PaperTrail</h3>
-      <p>A local-first macOS document organizer with OCR-powered search.</p>
-      <img src="https://img.shields.io/badge/Python-71866D?style=flat-square&logo=python&logoColor=F7F6F2" alt="Python" />
-      <img src="https://img.shields.io/badge/SQLite-30363D?style=flat-square&logo=sqlite&logoColor=F7F6F2" alt="SQLite" />
-      <img src="https://img.shields.io/badge/OCR-30363D?style=flat-square" alt="OCR" />
-      <img src="https://img.shields.io/badge/macOS-30363D?style=flat-square&logo=apple&logoColor=F7F6F2" alt="macOS" />
-      <p><a href="https://github.com/trusdd/papertrail">Source Code</a> &nbsp;·&nbsp; <a href="https://github.com/trusdd/papertrail/releases/latest">Latest Release</a></p>
+
+### ECHO — Digital Art & Culture
+
+An independent editorial platform exploring digital art,
+visual culture and creative technology.
+
+Built around a component-based frontend with client-side
+routing and animated user interactions.
+
+**Engineering focus:** UI architecture, navigation,
+animation orchestration and responsive layouts.
+
+`React` `TypeScript` `Vite` `GSAP` `React Router`
+
+[Live Demo](https://trusdd.github.io/ECHO/)
+· [Source Code](https://github.com/trusdd/ECHO)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+
+### Vogue Store — Digital Commerce Experience
+
+A modern luxury streetwear web experience focused on
+immersive product presentation and visual interaction.
+
+**Engineering focus:** interactive interfaces,
+3D rendering and animation-driven experiences.
+
+`React` `Three.js` `React Three Fiber` `GSAP`
+
+[Live Demo](https://trusdd.github.io/vogue-store/)
+· [Source Code](https://github.com/trusdd/vogue-store)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+
+### ArtPhone — Product Experience
+
+A frontend product presentation project exploring
+interface composition and digital product storytelling.
+
+**Engineering focus:** responsive UI, visual hierarchy
+and frontend implementation.
+
+`JavaScript` `HTML` `CSS`
+
+[Live Demo](https://trusdd.github.io/ArtPhone-redesign/)
+· [Source Code](https://github.com/trusdd/ArtPhone-redesign)
+
     </td>
   </tr>
 </table>
 
-<hr />
-
-<h3>02 &nbsp; / &nbsp; FRONTEND DEVELOPMENT</h3>
+### 02 / APPLICATION ENGINEERING
 
 <table>
   <tr>
-    <td width="49%" valign="top">
-      <h3>Vogue Store</h3>
-      <p>Frontend project built with React, Three.js and GSAP.</p>
-      <img src="https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=F7F6F2" alt="React" />
-      <img src="https://img.shields.io/badge/Three.js-30363D?style=flat-square&logo=threedotjs&logoColor=F7F6F2" alt="Three.js" />
-      <img src="https://img.shields.io/badge/GSAP-71866D?style=flat-square&logo=greensock&logoColor=F7F6F2" alt="GSAP" />
-      <p><a href="https://trusdd.github.io/vogue-store/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/trusdd/vogue-store">Source Code</a></p>
-    </td>
-    <td width="2%"></td>
-    <td width="49%" valign="top">
-      <h3>ArtPhone</h3>
-      <p>Frontend project built with HTML, CSS and JavaScript.</p>
-      <img src="https://img.shields.io/badge/HTML-30363D?style=flat-square&logo=html5&logoColor=F7F6F2" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-30363D?style=flat-square&logo=css3&logoColor=F7F6F2" alt="CSS" />
-      <img src="https://img.shields.io/badge/JavaScript-71866D?style=flat-square&logo=javascript&logoColor=F7F6F2" alt="JavaScript" />
-      <p><a href="https://trusdd.github.io/ArtPhone-redesign/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/trusdd/ArtPhone-redesign">Source Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="49%" valign="top">
-      <h3>ECHO</h3>
-      <p>Frontend project built with React, TypeScript and GSAP.</p>
-      <img src="https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=F7F6F2" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=F7F6F2" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/GSAP-71866D?style=flat-square&logo=greensock&logoColor=F7F6F2" alt="GSAP" />
-      <p><a href="https://trusdd.github.io/ECHO/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/trusdd/ECHO">Source Code</a></p>
-    </td>
-    <td width="2%"></td>
-    <td width="49%" valign="top">
-      <h3>Dashboard</h3>
-      <p>Dashboard project built with JavaScript, HTML and CSS.</p>
-      <img src="https://img.shields.io/badge/JavaScript-71866D?style=flat-square&logo=javascript&logoColor=F7F6F2" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML-30363D?style=flat-square&logo=html5&logoColor=F7F6F2" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-30363D?style=flat-square&logo=css3&logoColor=F7F6F2" alt="CSS" />
-      <p><a href="https://trusdd.github.io/dashboard/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/trusdd/dashboard">Source Code</a></p>
+    <td width="100%" valign="top">
+
+### PaperTrail — Local Document Intelligence
+
+A privacy-oriented desktop application that transforms
+local document collections into searchable archives.
+
+Uses OCR and incremental file indexing to detect changes
+and avoid unnecessary reprocessing.
+
+**Engineering focus:** file processing, content indexing,
+local persistence and automated testing.
+
+`Python` `SQLite` `Tesseract OCR` `SHA-256`
+
+[Source Code](https://github.com/trusdd/papertrail)
+
     </td>
   </tr>
 </table>
 
-<hr />
+### 03 / BACKEND SYSTEMS
 
-<h3>03 &nbsp; / &nbsp; BACKEND DEVELOPMENT</h3>
+| Project | Engineering focus | Stack |
+|---|---|---|
+| [Task Manager](https://github.com/trusdd/task-manager) | Authentication, authorization and task lifecycle | Java, Spring Boot, JWT |
+| [Java Task Processor](https://github.com/trusdd/java-task-processor) | Concurrent task execution and lifecycle management | Java 21, Spring Boot, Virtual Threads |
 
-<table>
-  <tr>
-    <td width="49%" valign="top">
-      <h3>Task Manager</h3>
-      <p>A Java and Spring Boot task manager with JWT authentication.</p>
-      <img src="https://img.shields.io/badge/Java-30363D?style=flat-square&logo=openjdk&logoColor=F7F6F2" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring_Boot-71866D?style=flat-square&logo=springboot&logoColor=F7F6F2" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/JWT-30363D?style=flat-square&logo=jsonwebtokens&logoColor=F7F6F2" alt="JWT" />
-      <p><a href="https://github.com/trusdd/task-manager">Source Code</a></p>
-    </td>
-    <td width="2%"></td>
-    <td width="49%" valign="top">
-      <h3>Java Task-Processor</h3>
-      <p>A Java 21 and Spring Boot processor using virtual threads.</p>
-      <img src="https://img.shields.io/badge/Java_21-30363D?style=flat-square&logo=openjdk&logoColor=F7F6F2" alt="Java 21" />
-      <img src="https://img.shields.io/badge/Spring_Boot-71866D?style=flat-square&logo=springboot&logoColor=F7F6F2" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Virtual_Threads-30363D?style=flat-square" alt="Virtual Threads" />
-      <p><a href="https://github.com/trusdd/java-task-processor">Source Code</a></p>
-    </td>
-  </tr>
-</table>
+---
+
+## ENGINEERING PRINCIPLES
+
+- **Separation of concerns** — keep application responsibilities clearly defined.
+- **Maintainability** — prefer readable, modular and testable implementations.
+- **Performance** — measure bottlenecks before optimizing.
+- **Reliability** — handle errors and unexpected application states explicitly.
+- **Pragmatism** — choose technologies based on requirements, not trends.
+
+---
+
+## DEVELOPMENT ENVIRONMENT
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/codex.svg?v=1" width="42" height="42" alt="Codex" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/openai.svg?v=1" width="42" height="42" alt="ChatGPT" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/cursor.svg?v=1" width="42" height="42" alt="Cursor" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/ai/gemini.svg?v=1" width="42" height="42" alt="Gemini" />
+
+</div>
 
 ---
 
 ## CONTRIBUTION ACTIVITY
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/trusdd/trusdd/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+  <img src="https://raw.githubusercontent.com/trusdd/trusdd/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution activity" />
 </div>
 
 ---
@@ -134,9 +198,18 @@
 ## LET'S CONNECT
 
 <div align="center">
-  <a href="https://t.me/trusdd"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/telegram.svg?v=1" width="20" height="20" alt="" /> Telegram</a>
+  <a href="https://t.me/trusdd">
+    <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/telegram.svg?v=1" width="20" height="20" alt="" />
+    Telegram
+  </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://artemiy.tech"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/website.svg?v=1" width="20" height="20" alt="" /> Website</a>
+  <a href="https://artemiy.tech">
+    <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/website.svg?v=1" width="20" height="20" alt="" />
+    Website
+  </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/trusdd/"><img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/linkedin.svg?v=1" width="20" height="20" alt="" /> LinkedIn</a>
+  <a href="https://www.linkedin.com/in/trusdd/">
+    <img src="https://raw.githubusercontent.com/trusdd/trusdd/main/assets/icons/linkedin.svg?v=1" width="20" height="20" alt="" />
+    LinkedIn
+  </a>
 </div>
